@@ -1,0 +1,225 @@
+/* ==========================================================================
+   OPEN SOURCE PROGRAMS & FELLOWSHIPS STYLES
+   ========================================================================== */
+
+.dev-oss-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: clamp(48px, 6vw, 72px) 20px 96px;
+}
+
+.dev-oss-header {
+    margin-bottom: 40px;
+    max-width: 760px;
+}
+
+.dev-oss-title {
+    font-size: clamp(32px, 4.5vw, 50px);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: var(--color-text-primary);
+    margin-bottom: 14px;
+    line-height: 1.15;
+}
+
+.dev-oss-sub {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+    line-height: 1.65;
+}
+
+/* Programs List */
+.dev-oss-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 48px;
+}
+
+.dev-oss-card {
+    background: #09090c;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-oss-card:hover {
+    border-color: rgba(255, 255, 255, 0.18);
+    background: #0e0f14;
+    transform: translateY(-2px);
+}
+
+.dev-oss-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.dev-oss-title-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.dev-oss-org {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--color-accent-emerald);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.dev-oss-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    letter-spacing: -0.015em;
+}
+
+.dev-oss-apply-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    background: #111218;
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-sm);
+    padding: 7px 15px;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-oss-apply-btn:hover {
+    background: #191b24;
+    border-color: var(--color-accent-emerald);
+    color: #ffffff;
+}
+
+.dev-oss-desc {
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    margin-bottom: 20px;
+}
+
+/* Meta Grid */
+.dev-oss-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    background: #050507;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-xs);
+    padding: 14px 18px;
+    margin-bottom: 16px;
+}
+
+.dev-oss-meta-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dev-oss-meta-label {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    color: var(--color-text-muted);
+}
+
+.dev-oss-meta-val {
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.dev-oss-tags {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.dev-oss-tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #94a3b8;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 2px 7px;
+    border-radius: 3px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Proposal Callout */
+.dev-proposal-callout {
+    background: #08090d;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    border-left: 3px solid #10b981;
+    border-radius: var(--radius-md);
+    padding: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.dev-proposal-text {
+    max-width: 680px;
+}
+
+.dev-proposal-tag {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--color-accent-emerald);
+    letter-spacing: 0.08em;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.dev-proposal-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 8px;
+}
+
+.dev-proposal-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+}
+
+.dev-proposal-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #03150d;
+    background: #10b981;
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-proposal-btn:hover {
+    background: #059669;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+@media (max-width: 768px) {
+    .dev-proposal-callout {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

@@ -1,0 +1,78 @@
+{
+  "club": {
+    "name": "GSoC Innovators Club",
+    "institution": "VIT Bhopal University",
+    "tagline": "Fostering innovation, open-source development, and practical learning",
+    "description": "A student-led technical community at VIT Bhopal University dedicated to fostering innovation, open-source development, and practical learning."
+  },
+  "journey": {
+    "title": "OUR JOURNEY",
+    "overview": "GSoC Innovators Club is a student-led technical community at VIT Bhopal University dedicated to fostering innovation, open-source development, and practical learning.",
+    "community": "The club brings together students who are passionate about technology, coding, and building solutions to real-world problems.",
+    "mission": "Through technical events, collaborative projects, and learning opportunities, it strives to create an environment where ideas turn into impactful solutions.",
+    "philosophy": "The club's journey is built around the belief that technology is best learned through practice.",
+    "coreFocus": "It encourages students to explore emerging technologies, strengthen their programming skills, and participate in initiatives that connect classroom knowledge with real-world applications."
+  },
+  "events": {
+    "title": "OUR EVENTS",
+    "majorInitiatives": [
+      {
+        "name": "Summer of Codefest 2.0",
+        "description": "Summer of Codefest 2.0 is one of the club's major initiatives. The national-level innovation challenge featured an online ideathon followed by a hybrid hackathon finale at VIT Bhopal University.",
+        "tracks": [
+          "AI Agents",
+          "Campus Innovation",
+          "Hardware and Robotics",
+          "Open Innovation",
+          "Machine Learning"
+        ],
+        "opportunities": "The event provided opportunities for mentorship, collaboration, and hands-on product development.",
+        "offlineFinale": {
+          "participants": 700,
+          "duration": "36-hour overnight hackathon",
+          "location": "VIT Bhopal University",
+          "significance": "The offline finale brought approximately 700 participants together for a 36-hour overnight hackathon. It marked an important milestone in the club's event-organizing journey, encouraging students to work under time constraints, develop innovative solutions, and experience the collaborative nature of software development."
+        }
+      }
+    ]
+  },
+  "technicalSessions": {
+    "title": "TECHNICAL SESSIONS AND COMMUNITY LEARNING",
+    "description": "The club also organizes technical sessions and community initiatives that encourage knowledge sharing and leadership.",
+    "activities": [
+      "Open-source awareness",
+      "Coding",
+      "Project development",
+      "Interactions with technology enthusiasts"
+    ],
+    "benefits": "These initiatives help students learn from peers, explore new areas of technology, and build confidence in their technical abilities."
+  },
+  "impact": {
+    "title": "OUR IMPACT",
+    "accessibility": "GSoC Innovators Club aims to make technical learning accessible and engaging for students at different levels of experience. Its events encourage participants to collaborate, solve problems, and develop practical skills.",
+    "industryPreparation": "Through open-source exposure, hackathons, and technical initiatives, the club supports students in building stronger portfolios and preparing for opportunities in the technology industry.",
+    "leadershipOpportunities": "The club also provides students with opportunities to take on leadership and organizational responsibilities. From technical development to event management and outreach, members can contribute to the community while developing key skills.",
+    "skillsDeveloped": [
+      "Teamwork",
+      "Communication",
+      "Project coordination",
+      "Leadership skills"
+    ],
+    "vision": "GSoC Innovators Club continues to build a community of learners, developers, and innovators at VIT Bhopal. Its vision is to encourage students to dream bigger, learn continuously, and create technology that makes a difference. By bringing together technical knowledge, collaboration, and innovation, the club aims to prepare the next generation of developers and technology leaders."
+  },
+  "teams": [
+    "Tech",
+    "Research",
+    "Social Media",
+    "Photography",
+    "Event Management",
+    "PR and Outreach",
+    "Design",
+    "Content",
+    "Finance"
+  ],
+  "howToJoin": {
+    "description": "Students of VIT Bhopal University can join GSoC Innovators Club by submitting an application through our dedicated Join Club portal. Select from 9 active teams: Tech, Research, Social Media, Photography, Event Management, PR and Outreach, Design, Content, and Finance.",
+    "route": "/join-club"
+  }
+}

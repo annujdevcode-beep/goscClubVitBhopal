@@ -1,0 +1,294 @@
+/* ==========================================================================
+   DEVELOPER FOLLOW US MENU — COMPACT FLOATING PANEL
+   ========================================================================== */
+
+.dev-follow-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    animation: devFollowFadeIn 0.16s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes devFollowFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Panel Container — Desktop floating near navbar actions */
+.dev-follow-panel {
+    position: fixed;
+    top: 68px;
+    right: max(20px, calc((100vw - 1280px) / 2 + 20px));
+    width: 340px;
+    max-width: calc(100vw - 32px);
+    background: #0d0d0d;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-md, 8px);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.04);
+    padding: 14px 14px 14px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    animation: devFollowSlideDown 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    z-index: 1201;
+}
+
+@keyframes devFollowSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px) scale(0.99);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Mobile Grabber Bar — Hidden on Desktop */
+.dev-follow-grabber {
+    display: none;
+    width: 36px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+    margin: 0 auto 6px auto;
+}
+
+/* Header */
+.dev-follow-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 2px 4px 6px 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dev-follow-title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.dev-follow-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono, 'JetBrains Mono', monospace);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-primary, #f4f4f5);
+    text-transform: uppercase;
+}
+
+.dev-follow-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-emerald, #10b981);
+    box-shadow: 0 0 6px rgba(16, 185, 129, 0.4);
+}
+
+.dev-follow-subtitle {
+    font-family: var(--font-mono, 'JetBrains Mono', monospace);
+    font-size: 0.72rem;
+    color: var(--text-muted, #71717a);
+    margin: 0;
+}
+
+/* Close ESC Key Badge */
+.dev-follow-close-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dev-follow-kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono, 'JetBrains Mono', monospace);
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: var(--text-muted, #71717a);
+    background: #141416;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    padding: 2px 6px;
+    line-height: 1.2;
+    transition: all 0.12s ease;
+}
+
+.dev-follow-close-btn:hover .dev-follow-kbd {
+    color: var(--text-primary, #f4f4f5);
+    background: #1f1f23;
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Platform Items List */
+.dev-follow-list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dev-follow-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm, 6px);
+    border: 1px solid transparent;
+    background: transparent;
+    text-decoration: none;
+    color: var(--text-primary, #f4f4f5);
+    transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.dev-follow-item:hover,
+.dev-follow-item:focus-visible {
+    background: #151518;
+    border-color: rgba(255, 255, 255, 0.08);
+    outline: none;
+}
+
+.dev-follow-item-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.dev-follow-icon-box {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    background: #18181b;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.dev-follow-icon {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+    filter: brightness(0.95);
+    opacity: 0.9;
+    transition: opacity 0.14s ease, filter 0.14s ease;
+}
+
+.dev-follow-item:hover .dev-follow-icon {
+    opacity: 1;
+    filter: brightness(1.1);
+}
+
+.dev-follow-meta {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 1px;
+}
+
+.dev-follow-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-primary, #f4f4f5);
+    line-height: 1.2;
+}
+
+.dev-follow-handle {
+    font-family: var(--font-mono, 'JetBrains Mono', monospace);
+    font-size: 0.7rem;
+    color: var(--text-muted, #71717a);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.2;
+}
+
+.dev-follow-arrow {
+    font-family: var(--font-mono, 'JetBrains Mono', monospace);
+    font-size: 0.85rem;
+    color: var(--text-muted, #71717a);
+    transition: transform 0.14s ease, color 0.14s ease;
+    margin-left: 8px;
+    flex-shrink: 0;
+}
+
+.dev-follow-item:hover .dev-follow-arrow {
+    transform: translateX(3px);
+    color: var(--accent-emerald, #10b981);
+}
+
+/* ==========================================================================
+   MOBILE RESPONSIVENESS — BOTTOM SHEET
+   ========================================================================== */
+
+@media (max-width: 640px) {
+    .dev-follow-backdrop {
+        align-items: flex-end;
+        justify-content: center;
+    }
+
+    .dev-follow-panel {
+        top: auto;
+        right: auto;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        max-width: 100%;
+        border-radius: 14px 14px 0 0;
+        border-bottom: none;
+        border-left: none;
+        border-right: none;
+        padding: 12px 16px calc(16px + env(safe-area-inset-bottom, 0px)) 16px;
+        animation: devFollowSlideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes devFollowSlideUp {
+        from {
+            opacity: 0;
+            transform: translateY(100%);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .dev-follow-grabber {
+        display: block;
+    }
+
+    .dev-follow-item {
+        min-height: 48px;
+        padding: 10px 12px;
+    }
+
+    .dev-follow-icon-box {
+        width: 32px;
+        height: 32px;
+    }
+
+    .dev-follow-icon {
+        width: 17px;
+        height: 17px;
+    }
+}

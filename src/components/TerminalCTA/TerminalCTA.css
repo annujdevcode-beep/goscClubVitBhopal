@@ -1,0 +1,246 @@
+/* ==========================================================================
+   DEVELOPER TERMINAL CTA & OPEN SOURCE INVITATION
+   ========================================================================== */
+
+.dev-cta-section {
+    padding: clamp(60px, 8vw, 96px) 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    background: #050505;
+}
+
+.dev-cta-container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.dev-cta-card {
+    background: #09090c;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-md);
+    padding: clamp(32px, 5vw, 56px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.dev-cta-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-accent-emerald);
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    padding: 4px 10px;
+    border-radius: var(--radius-xs);
+    margin-bottom: 20px;
+    letter-spacing: 0.06em;
+}
+
+.dev-cta-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--color-accent-emerald);
+    animation: statusPulse 2s infinite ease-in-out;
+}
+
+.dev-cta-title {
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: var(--color-text-primary);
+    margin-bottom: 14px;
+    line-height: 1.15;
+}
+
+.dev-cta-subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+    max-width: 620px;
+    margin-bottom: 32px;
+}
+
+/* CLI Command Box */
+.dev-cta-cmd-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #040406;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-sm);
+    padding: 8px 14px;
+    max-width: 100%;
+    margin-bottom: 32px;
+}
+
+.dev-cta-prompt {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-accent-emerald);
+}
+
+.dev-cta-cmd {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: #e2e8f0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.dev-cta-copy-btn {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 3px 8px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-cta-copy-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+/* Dual Actions */
+.dev-cta-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.dev-cta-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #03150d;
+    background: #10b981;
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    border-radius: var(--radius-sm);
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-cta-btn-primary:hover {
+    background: #059669;
+    color: #ffffff;
+    box-shadow: 0 0 24px -4px rgba(16, 185, 129, 0.4);
+    transform: translateY(-1px);
+}
+
+.dev-cta-arrow {
+    transition: transform var(--motion-duration-fast) ease;
+}
+
+.dev-cta-btn-primary:hover .dev-cta-arrow {
+    transform: translateX(3px);
+}
+
+.dev-cta-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    background: #111218;
+    border: 1px solid var(--border-medium);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-cta-btn-secondary:hover {
+    background: #191b24;
+    border-color: var(--border-strong);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+/* Social Strip */
+.dev-cta-social-strip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding-top: 24px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.dev-social-strip-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--color-text-muted);
+}
+
+.dev-social-pills-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.dev-social-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--color-text-secondary);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 4px 10px;
+    border-radius: var(--radius-xs);
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-social-chip:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.16);
+}
+
+.dev-social-icon {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+
+@media (max-width: 640px) {
+    .dev-cta-cmd-box {
+        width: 100%;
+    }
+
+    .dev-cta-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .dev-cta-actions button,
+    .dev-cta-actions a {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,227 @@
+/* ==========================================================================
+   DEVELOPER COMMUNITY ECOSYSTEM STYLES
+   ========================================================================== */
+
+.dev-community-section {
+    padding: clamp(60px, 8vw, 96px) 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    background: #060608;
+}
+
+.dev-community-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.dev-community-header {
+    margin-bottom: 40px;
+    max-width: 640px;
+}
+
+.dev-community-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-accent-emerald);
+    letter-spacing: 0.08em;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.dev-community-title {
+    font-size: clamp(28px, 3.8vw, 40px);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--color-text-primary);
+    margin-bottom: 8px;
+}
+
+.dev-community-sub {
+    font-size: 15px;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+/* Platforms Grid */
+.dev-platforms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-bottom: 36px;
+}
+
+.dev-platform-card {
+    background: #09090c;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-platform-card:hover {
+    border-color: rgba(255, 255, 255, 0.18);
+    background: #0f1015;
+    transform: translateY(-2px);
+}
+
+.dev-platform-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.dev-platform-icon-wrap {
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dev-platform-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.dev-platform-badge {
+    font-family: var(--font-mono);
+    font-size: 9.5px;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 2px 6px;
+    border-radius: 3px;
+    letter-spacing: 0.04em;
+}
+
+.dev-platform-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+    margin-bottom: 8px;
+}
+
+.dev-platform-desc {
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: var(--color-text-secondary);
+    margin-bottom: 18px;
+    flex: 1;
+}
+
+.dev-platform-footer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--color-accent-emerald);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 12px;
+}
+
+.dev-platform-arrow {
+    transition: transform var(--motion-duration-fast) ease;
+}
+
+.dev-platform-card:hover .dev-platform-arrow {
+    transform: translateX(3px);
+}
+
+/* 3-Step Workflow Card */
+.dev-workflow-card {
+    background: #09090c;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: var(--radius-md);
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dev-workflow-step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dev-step-num {
+    font-family: var(--font-mono);
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--color-accent-emerald);
+    background: rgba(16, 185, 129, 0.08);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.dev-step-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.dev-step-text strong {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.dev-step-text span {
+    font-size: 12.5px;
+    color: var(--color-text-secondary);
+}
+
+.dev-workflow-divider {
+    font-family: var(--font-mono);
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.dev-workflow-join-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #03150d;
+    background: #10b981;
+    border-radius: var(--radius-sm);
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: all var(--motion-duration-fast) ease;
+}
+
+.dev-workflow-join-btn:hover {
+    background: #059669;
+    color: #ffffff;
+}
+
+@media (max-width: 860px) {
+    .dev-workflow-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .dev-workflow-divider {
+        display: none;
+    }
+}
